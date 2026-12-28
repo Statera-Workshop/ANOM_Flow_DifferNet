@@ -1,0 +1,17 @@
+{
+ "name": "unsb_differnet",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9966,
+ "chance": 0.5,
+ "first10_loss": -0.27166,
+ "last10_loss": -0.82664,
+ "gpu_h": 0.008,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:41",
+ "notes": "DifferNet (Rudolph et al. 2021): normalizing flow (8 affine couplings) on concatenated pooled ImageNet ResNet-18 layer 1-3 features (448-d) of normal crops with flips / rotations; score = mean NLL over 4 transforms; 7433 normal train crops, test 6699 (4848 anomalous); 4000 steps; seed 777"
+}
